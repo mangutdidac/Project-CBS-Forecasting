@@ -46,21 +46,27 @@ El objetivo es capturar patrones temporales, dinámicas sectoriales y relaciones
 <h2>🏗 Arquitectura del Proyecto</h2>
 
 <pre><code>
-project/
+project CBS Forecasting/
 │
 ├── data/
-│   ├── cbs_master_dataset.csv
 │   └── ML_data/
-│       ├── train.csv
-│       └── test.csv
+│       
 │
 ├── pages/
-│   └── 02_Data_Preparation.py
+|   └── 01_Extracción_de_datos_y_tratamiento_de_nulos.py
+│   └── 02_Análisis_exploratorio_y_tratamiento_de_outliers.py
 │
+├── images/
+|
+|
 ├── src/
 │   └── utils/
+│   └── config/
+│   └── export/
+│   └── ingestion/
+│   └── processing/
 │
-├── app.py
+├── Inicio.py
 ├── requirements.txt
 ├── README.md
 └── .gitignore
