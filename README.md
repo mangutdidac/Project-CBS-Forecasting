@@ -371,5 +371,5 @@ Proyecto desarrollado por <strong>Dídac Mangut Soria</strong>, Analista de Dato
 <h2>📬 Contacto</h2>
 
 <p>
-Disponible para oportunidades en análisis de datos, forecasting económico y proyectos de Machine Learning.
+Dídac Mangut Soria | +34611443771 | mangutdidac@gmail.com | https://www.linkedin.com/in/dídac-mangut-soria/
 </p>
